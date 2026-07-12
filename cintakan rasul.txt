@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="UTF-8">
+<title>Game Rasulullah</title>
+</head>
+<body style="font-family:Arial;text-align:center;background:#f4f4f4;">
+<h1>🎮 Game Cinta Akan Rasulullah</h1>
+<p>Alhamdulillah! Fail HTML anda berjaya berfungsi.</p>
+
+<button onclick="alert('Tahniah! Anda berjaya membuat fail HTML.')">
+Mula
+</button>
+
+</body>
+</html>
